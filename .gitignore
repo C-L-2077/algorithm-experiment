@@ -1,0 +1,8 @@
+*.docx
+*.png
+*.exe
+*.zip
+gen_report.py
+plot.py
+__pycache__/
+20241120164-王鲸民/
